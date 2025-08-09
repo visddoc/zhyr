@@ -1,0 +1,38 @@
+{
+  "name": "@visddoc/zhyr",
+  "version": "1.0.0",
+  "description": "Secure Everything, Effortlessly.",
+  "main": "src/js/zhyr.js",
+  "scripts": {
+    "zhyr": "node src/js/zhyr.js",
+    "test-lib-aes": "node tests/lib/aes.test.js",
+    "test-lib-base64": "node tests/lib/base64.test.js",
+    "test-lib-md5": "node tests/lib/md5.test.js",
+    "test-lib-sha": "node tests/lib/sha.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/visddoc/zhyr.git"
+  },
+  "keywords": [
+    "e2e",
+    "js",
+    "simple",
+    "encryption",
+    "cryptographi",
+    "javascript"
+  ],
+  "author": "visddoc",
+  "license": "GPL-3.0",
+  "bugs": {
+    "url": "https://github.com/visddoc/zhyr/issues"
+  },
+  "homepage": "https://github.com/visddoc/zhyr#readme",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jest": "^30.0.5"
+  }
+}
